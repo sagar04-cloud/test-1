@@ -1,0 +1,9 @@
+2bac16a Merge pull request #3 from sohan20051519/fix/react-to-print-usage
+57634f4 Fix: Correct mismatched closing tags in templates
+a588cdb Merge pull request #2 from sohan20051519/fix/react-to-print-usage
+0d2959c Fix: Correct usage of react-to-print library
+1987352 feat: Refactor resume building core
+e473443 Merge pull request #1 from sohan20051519/feature/new-pages-and-material-ui
+9466ebd feat: Add new pages and Material-UI theme
+4c40107 feat: Initialize AI Resume Architect project
+2047d20 Initial commit

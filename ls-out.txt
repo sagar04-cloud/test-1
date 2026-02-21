@@ -1,0 +1,10 @@
+﻿components/ResumeForm.tsx
+components/ResumePreview.tsx
+components/templates/ChronologicalTemplate.tsx
+components/templates/ClassicTemplate.tsx
+components/templates/CompactTemplate.tsx
+components/templates/CoralTemplate.tsx
+components/templates/ExecutiveTemplate.tsx
+components/templates/ModernTemplate.tsx
+components/templates/OnyxTemplate.tsx
+components/templates/TechnicalTemplate.tsx

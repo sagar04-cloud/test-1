@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+@config "./tailwind.config.js";
+
+@layer base {
+  :root {
+    /* Modern Violet/Blue Theme */
+    --background: 240 20% 98%;
+    --on-background: 240 10% 15%;
+
+    --surface: 0 0% 100%;
+    --on-surface: 240 10% 20%;
+
+    --surface-variant: 240 15% 96%;
+    --on-surface-variant: 240 5% 40%;
+
+    --primary: 250 80% 64%;
+    /* Modern Violet */
+    --on-primary: 0 0% 100%;
+
+    --secondary: 200 80% 60%;
+    /* Light Blue Accent */
+    --on-secondary: 0 0% 100%;
+
+    --outline: 240 10% 85%;
+    --error: 0 80% 60%;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-purple-100 selection:text-purple-700 font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold tracking-tight text-slate-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-violet-600 text-white px-5 py-2.5 rounded-lg font-medium shadow-sm hover:bg-violet-700 hover:shadow-md transition-all active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-lg font-medium shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all active:scale-[0.98];
+  }
+
+  .input-field {
+    @apply w-full bg-white border border-slate-200 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-violet-500/20 focus:border-violet-500 transition-all outline-none placeholder:text-slate-400;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden;
+  }
+}
